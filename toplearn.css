@@ -1,0 +1,73 @@
+*{
+font-family: 'calibri';
+}
+.site-header .top-menu-nav ul {
+    list-style: none;
+}
+.top-menu-nav a{
+    text-decoration: none;
+}
+.top-menu-nav a:hover,.course-nav a:hover,.footer-nav a:hover{
+    color: brown;
+}
+.site-header .avatar{
+    border-radius: 100%;
+}
+.top-banner .hero{
+    text-align: center;
+    font-size: larger;
+}
+.top-banner .hero .search{
+    border: none;
+    background: none;
+}
+.top-banner{
+    background-image: url(toplearn/banner.png);
+}
+.course-nav ul{
+    list-style: none;
+}
+.course-nav a{
+    text-decoration: none;
+}
+.slider{
+    text-align: center;
+}
+.slider img{
+    border-radius: 20px;
+}
+.latest-courses h2{
+    border-left: 150px solid rgb(136, 136, 253);
+    line-height: 2px;
+}
+.latest-courses h3{
+    border-bottom: 2px solid rgb(136, 136, 253) ;
+    width: 93px;
+    
+}
+.course-card{
+    border: 2px solid gray;
+    width: fit-content;
+    border-radius: 10px 10px 0px 0px;
+}
+.course-card hr{
+    width:90%;
+}
+.course-card .course-name{
+    text-align: center;
+}
+.course-card .course-price{
+    color: rgb(39, 198, 39);
+}
+.toplearn{
+    text-align: center;
+
+}
+.footer{
+    background-image: url(toplearn/footer-back.png);
+}
+
+.footer-nav ul a{
+    text-decoration: none;
+    color: white;
+}
